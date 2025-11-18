@@ -1,0 +1,193 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  background-image: url(https://wallpaperaccess.com/full/32822.jpg);
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  background-size: cover;
+
+  background-position: center;
+  background-clip: content-box;
+}
+
+h1 {
+  text-align: center;
+  background: linear-gradient(to right, #2c5364, hwb(249 3% 62%));
+  font-weight: 900;
+  font-size: 38px;
+  color: #ffffff;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: 750px;
+  border: 3px solid #4a90e2;
+  box-shadow: 2px 4px 30px rgb(0, 157, 255);
+}
+
+form {
+  width: 600px;
+  margin: 50px auto;
+  border-radius: 20px;
+  padding: 10px;
+  margin-right:auto ;
+
+}
+
+.fieldset {
+  border: 3px solid #4a90e2;
+  border-radius: 25px;
+  padding: 10px;
+  
+  backdrop-filter: blur(5px);
+  box-shadow: 2px 4px 30px rgb(0, 157, 255); 
+ 
+  
+}
+
+legend {
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 20px;
+  padding: 8px 15px;
+  background: linear-gradient(#7288a1, #4c5c84);
+  border-radius: 15px;
+  border: 2px solid #5ca3e6;
+}
+input {
+  background-color: rgb(219, 208, 208);
+}
+
+table {
+  width: 100%;
+  margin-left: 0%;
+}
+
+
+label {
+  color: #3c80ed;
+  font-weight: 600;
+  font-size: 17px;
+}
+
+input,
+textarea,
+select {
+  border-radius: 30px;
+  padding: 20px;
+  font-size: 15px;
+  font-weight: 800px;
+  
+}
+
+input[required] {
+  border: 2px solid rgb(255, 0, 47);
+}
+
+input[optional] {
+  border: 3px solid green;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  background-color: #72aab4;
+  box-shadow: 3px 4px 20px rgb(224, 224, 183);
+}
+
+input + p {
+  background-color: rgb(114, 110, 116);
+  width: 200px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 1000px;
+
+  display: none;
+}
+
+input:focus + p  {
+  display: block;
+}
+
+input[type="radio"] {
+  height: 15px;
+  width: 15px;
+}
+
+input[type="radio"]:checked {
+  height: 25px;
+  width: 25px;
+}
+
+input[type="radio"]:checked + label {
+  font-size: 20px;
+  color: green;
+}
+
+input[type="email"] ~ img {
+  height: 20px;
+  display: none;
+}
+
+input[type="email"]:invalid ~ .invalid {
+  display: inline;
+}
+
+input[type="email"]:valid ~ .valid {
+  display: inline;
+}
+
+label {
+  margin-right: 45px;
+}
+
+.fieldset2 {
+  border: 3px solid #4a90e2;
+  border-radius: 25px;
+  padding: 30px;
+  padding-right: 80px;
+  backdrop-filter: blur(5px);
+  box-shadow: 2px 4px 30px rgb(0, 157, 255);
+}
+
+button {
+  border-radius: 5px;
+  width: 100px;
+  height: 50px;
+  background-color: #7997ec;
+  box-shadow: 2px 4px 30px rgb(0, 157, 255);
+
+  padding: auto 10px;
+}
+
+
+td
+{
+   padding-top: 20px;
+
+}
+
+.op
+{
+    padding-left: 6px;
+}
+
+#pl {
+  background-color: rgb(114, 110, 116);
+  width: 200px;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 1000px;
+
+  display: none;
+}
+
+input[type="email"]:focus ~#pl  {
+  display: block;
+}

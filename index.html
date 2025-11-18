@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+   <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/015/546/066/non_2x/form-icon-free-vector.jpg">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <h1>COURSE REGISTRATION FORM</h1> 
+
+ <form action="">
+
+  <fieldset class="fieldset">
+    <legend>Personal details :-</legend>
+
+      <table>
+        <tr><td><label class="op" for="name">First Name</label></td>
+       <td> <input type="text" name="firstName" required  minlength="6" >
+        <p>Enter your firstName</p>
+        </td>
+    
+        </tr>
+        
+       <tr>
+        <td><label class="op" for="Sname">Surname</label></td>
+        <td><input type="text"  optional>
+         <p>Enter your lastName</p></td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="mob">Mobile Number</label></td>
+        <td><input type="tel" required>
+         <p>Enter your Mobile Number</p></td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="email">Email</label></td>
+        <td><input type="email" required placeholder="EX : afrozbiradar@gmail.com" >
+          <img class="valid" src="https://cdn-icons-png.flaticon.com/128/16994/16994871.png" alt="">
+         <img class="invalid" src="https://cdn-icons-png.flaticon.com/128/17386/17386080.png" alt="">
+         <p id="pl">Enter your Email</p>
+         
+         </td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="pass">Password</label></td>
+        <td><input type="password" required placeholder="min 5 characters">
+        <p>Enter your password</p></td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="ConPass">Confirm Password</label></td>
+        <td><input type="password" placeholder="min 5 characters" optional>
+        <p>confirm your password</p></td>
+       </tr>
+
+       <tr>
+        <td><label  class="op" for="Dob">DOB</label></td>
+        <td><input type="date"></td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="gender">Gender</label></td>
+        <td><input type="radio" name="Gender" value="Male"><label for=""gender>Male</label>
+            <input type="radio" name="Gender" value="Female"><label>Female</label>
+            <input type="radio" name="Gender" value="Custom"><label>Custom</label>
+        </td>
+       </tr>
+
+       <tr>
+        <td><label class="op" for="country">Select Country</label></td>
+            <td>
+            <select name="country" id="country" >
+                <option value="SEL">---SELECT COUNTRY---</option>
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+                <option value="UAE">UAE</option>
+                <option value="CHINA">CHINA</option>
+                <option value="KOREA">KOREA</option>
+            </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label class="op" for="pic">Upload Picture</label></td>
+            <td><input type="file" multiple ></td>
+        </tr>
+        <tr>
+            <td><input class="op" type="reset"></td>
+            <td><label for=""><button><a href="nextform.html" target="_blank" style="text-decoration: none;">NEXT PAGE</a></button></label></td>
+        </tr>
+
+    </table>
+  </fieldset>
+
+  
+ </form>
+
+<hr>
+ 
+
+
+ 
+</body>
+</html>
